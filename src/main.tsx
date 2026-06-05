@@ -9,6 +9,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { RouterProvider, createRouter } from "@tanstack/react-router";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { NotFound } from "./components/biz/404";
 import { Logo } from "./components/common/logo";
 import { Loader } from "./components/common/Loader";
@@ -71,6 +72,7 @@ if (!rootElement.innerHTML) {
 				</AppProvider>
 				<ReactQueryDevtools initialIsOpen={false} />
 				<Analytics />
+				<SpeedInsights />
 			</QueryClientProvider>
 		</React.StrictMode>,
 	);
