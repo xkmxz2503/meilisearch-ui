@@ -8,6 +8,7 @@ import { AppProvider } from "@/providers";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { RouterProvider, createRouter } from "@tanstack/react-router";
+import { Analytics } from "@vercel/analytics/react";
 import { NotFound } from "./components/biz/404";
 import { Logo } from "./components/common/logo";
 import { Loader } from "./components/common/Loader";
@@ -69,6 +70,7 @@ if (!rootElement.innerHTML) {
 					<RouterProvider router={router} />
 				</AppProvider>
 				<ReactQueryDevtools initialIsOpen={false} />
+				<Analytics />
 			</QueryClientProvider>
 		</React.StrictMode>,
 	);
